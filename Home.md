@@ -1,4 +1,4 @@
-该文档主要用户对**`JDSJH - Android Client`**的优化方案和策略。
+该文档主要用户对**` - Android Client`**的优化方案和策略。
 
 ## Code Style / 代码规范
  - private修饰变量前缀加m，例如：private int mCount;
