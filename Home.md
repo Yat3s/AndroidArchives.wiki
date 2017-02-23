@@ -20,7 +20,7 @@ RxJava是一个在 Java VM 上使用可观测的序列来组成异步的、基�
 
 ### Retrofit
 Retrofit 是`Square`公司开发的一个网络库，能完美的和Okhttp配合完成绝大部分的网络场景，同时能够和RxJava进行结合让网络请求变得非常简便。   
-**使用参考：***
+**使用参考：**
 ```
     @GET("/api/userInfo")
     Observable<UserInfo> getUserInfo(@Field("id") String uid);
@@ -50,7 +50,7 @@ Retrofit 是`Square`公司开发的一个网络库，能完美的和Okhttp配合
 
 ### ButterKnife
 ButterKnife是一个View注入的插件，对比于现在的我们所使用Annotation来说，ButterKnife所使用的apt在编译时候生成view的注释代码大大加快了在运行时候通过注解反射来绑定View的时间，可以通过Android Studio插件进行一键来生成View的绑定。   
-**使用参考：***
+**使用参考：**
 ```
 @Bind(R.id.toolbar)
 Toolbar toolbar;
