@@ -7,6 +7,15 @@
  - xml布局文件命名为：activity_topic, fragment_feed, layout_loading, dialog_selector等
  - 控件id一般为操作大领域-小领域-控件类型，例如：car_wheel_btn;
 
+## Architecture / 基本结构
+![image](https://cloud.githubusercontent.com/assets/14801837/23258443/41c05e0a-fa03-11e6-8797-c58f1ccd5253.png)
+- 其中说明几点：
+ - 自上向下不能存在任何依赖关系，从上而下或者同层可以存在依赖关系。
+ - 同层级如果能够依靠Dagger解耦就尽量解耦。
+ - 其中Application层将按照功能视图相关、CustomView、Service进行分包。
+ - 现在的package也将按照这个结构进行分包。
+ - 在项目壮大将会给部分module分成一个git submodule来管理
+
 ## Network & Protocol  / 网络协议处理
 ### RxJava
 RxJava是一个在 Java VM 上使用可观测的序列来组成异步的、基于事件的程序的库，主要特性有以下几点：
@@ -65,6 +74,7 @@ public void commit() {
 
 ## Others tip / 其他提示
 - 在开发中尽量用Gradle/Jar导入项目，可以省去Java类的编译时间。
-- View尽量手写
+- 一些通用性的View尽量去封装处理，比如咱们的`我的`个人信息里面有多个item是可以复用在多个个人信息页中。
+- 
 
 
