@@ -5,7 +5,7 @@
  - static修饰变量前缀加s，例如：static String sName;
  - const常量为大写，例如：private final static int DEFAULT_TIME;
  - xml布局文件命名为：activity_topic, fragment_feed, layout_loading, dialog_selector等
- - 控件id一般为操作大领域_小领域_控件类型，例如：car_wheel_btn;
+ - 控件id一般为操作大领域-小领域-控件类型，例如：car_wheel_btn;
 
 ## Network & Protocol  / 网络协议处理
 ### RxJava
