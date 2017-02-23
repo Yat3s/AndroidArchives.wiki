@@ -19,13 +19,19 @@ RxJava是一个在 Java VM 上使用可观测的序列来组成异步的、基�
 > GITHUB：[ReactiveX/RxJava](https://github.com/ReactiveX/RxJava)
 
 ### Retrofit
-Retrofit 是`Square`公司开发的一个网络库，能完美的和Okhttp配合完成绝大部分的网络场景，同时能够和RxJava进行结合让网络请求变得非常简便。
+Retrofit 是`Square`公司开发的一个网络库，能完美的和Okhttp配合完成绝大部分的网络场景，同时能够和RxJava进行结合让网络请求变得非常简便。   
+**使用参考：***
+```
+    @FormUrlEncoded
+    @POST("/api/userInfo")
+    Observable<UserInfo> getUserInfo(@Field("uidStr") String uid, @Field("platform") String platform);
+```
 
 > 参考文档：[快速Android开发系列网络篇之Retrofit](http://www.cnblogs.com/angeldevil/p/3757335.html)   
 > GITHUB：[Square/retrofit](https://github.com/square/retrofit)
 
 ### ButterKnife
-ButterKnife是一个View注入的插件，对比于现在的我们所使用Annotation来说，ButterKnife所使用的apt在编译时候生成view的注释代码大大加快了在运行时候通过注解反射来绑定View的时间，可以通过Android Studio插件进行一键来生成View的绑定。
+ButterKnife是一个View注入的插件，对比于现在的我们所使用Annotation来说，ButterKnife所使用的apt在编译时候生成view的注释代码大大加快了在运行时候通过注解反射来绑定View的时间，可以通过Android Studio插件进行一键来生成View的绑定。   
 **使用参考：***
 ```
 @Bind(R.id.toolbar)
@@ -39,5 +45,8 @@ public void commit() {
 > 参考文档：[Butterknife docs](http://jakewharton.github.io/butterknife/)   
 > GITHUB：[JakeWharton/butterknife](https://github.com/JakeWharton/butterknife)
 
+## Others tip / 其他提示
+- 在开发中尽量用Gradle/Jar导入项目，可以省去Java类的编译时间。
+- View尽量手写
 
 
