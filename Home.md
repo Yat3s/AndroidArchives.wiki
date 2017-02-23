@@ -22,9 +22,27 @@ RxJava是一个在 Java VM 上使用可观测的序列来组成异步的、基�
 Retrofit 是`Square`公司开发的一个网络库，能完美的和Okhttp配合完成绝大部分的网络场景，同时能够和RxJava进行结合让网络请求变得非常简便。   
 **使用参考：***
 ```
-    @FormUrlEncoded
-    @POST("/api/userInfo")
-    Observable<UserInfo> getUserInfo(@Field("uidStr") String uid, @Field("platform") String platform);
+    @GET("/api/userInfo")
+    Observable<UserInfo> getUserInfo(@Field("id") String uid);
+
+    @POST("/api/file")
+    Observable<HttpResult> uploadFile(@Part("file") RequestBody file);
+    
+    // 结合RxJava
+    apiService.getUserInfo(mTargetUserId)
+                .observeOn(AndroidSchedulers.mainThread())
+                .subscribeOn(Schedulers.io())
+                .subscribe(new ResultCallback<UserInfo>() {
+                    @Override
+                    protected void onFailure(ApiException e) {
+                        // Do something.
+                    }
+
+                    @Override
+                    protected void onSuccess(UserInfo userInfo) {
+                        // Do something.
+                    }
+                })
 ```
 
 > 参考文档：[快速Android开发系列网络篇之Retrofit](http://www.cnblogs.com/angeldevil/p/3757335.html)   
