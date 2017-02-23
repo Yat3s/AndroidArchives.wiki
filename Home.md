@@ -8,7 +8,7 @@
  - 控件id一般为操作大领域_小领域_控件类型，例如：car_wheel_btn;
 
 ## Network & Protocol  / 网络协议处理
-#### RxJava
+### RxJava
 RxJava是一个在 Java VM 上使用可观测的序列来组成异步的、基于事件的程序的库，主要特性有以下几点：
  - 灵活的线程切换
  - 强大的多种操作符功能
@@ -17,7 +17,7 @@ RxJava是一个在 Java VM 上使用可观测的序列来组成异步的、基�
 参考文档：[给 Android 开发者的 RxJava 详解](http://gank.io/post/560e15be2dca930e00da1083)
 GITHUB：[ReactiveX/RxJava](https://github.com/ReactiveX/RxJava)
 
-#### Retrofit
+### Retrofit
 Retrofit 是`Square`公司开发的一个网络库，能完美的和Okhttp配合完成绝大部分的网络场景，同时能够和RxJava进行结合让网络请求变得非常简便。
 
 参考文档：[快速Android开发系列网络篇之Retrofit](http://www.cnblogs.com/angeldevil/p/3757335.html)
