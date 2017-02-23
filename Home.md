@@ -14,12 +14,13 @@ RxJava是一个在 Java VM 上使用可观测的序列来组成异步的、基�
  - 强大的多种操作符功能
  - 方便的绑定页面的生命周期
  - 单一的数据类型，强大的异步回调
-参考文档：[给 Android 开发者的 RxJava 详解](http://gank.io/post/560e15be2dca930e00da1083)
+
+参考文档：[给 Android 开发者的 RxJava 详解](http://gank.io/post/560e15be2dca930e00da1083)   
 GITHUB：[ReactiveX/RxJava](https://github.com/ReactiveX/RxJava)
 
 ### Retrofit
 Retrofit 是`Square`公司开发的一个网络库，能完美的和Okhttp配合完成绝大部分的网络场景，同时能够和RxJava进行结合让网络请求变得非常简便。
 
-参考文档：[快速Android开发系列网络篇之Retrofit](http://www.cnblogs.com/angeldevil/p/3757335.html)
+参考文档：[快速Android开发系列网络篇之Retrofit](http://www.cnblogs.com/angeldevil/p/3757335.html)   
 GITHUB：[Square/retrofit](https://github.com/square/retrofit)
 
