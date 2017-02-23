@@ -75,6 +75,5 @@ public void commit() {
 ## Others tip / 其他提示
 - 在开发中尽量用Gradle/Jar导入项目，可以省去Java类的编译时间。
 - 一些通用性的View尽量去封装处理，比如咱们的`我的`个人信息里面有多个item是可以复用在多个个人信息页中。
-- 
 
 
