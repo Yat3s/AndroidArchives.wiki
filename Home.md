@@ -1,4 +1,4 @@
-该文档主要用户对`JDSJH - Android Client`的优化方案和策略。
+该文档主要用户对**`JDSJH - Android Client`**的优化方案和策略。
 
 ## Code Style / 代码规范
  - private修饰变量前缀加m，例如：private int mCount;
@@ -23,14 +23,3 @@ Retrofit 是`Square`公司开发的一个网络库，能完美的和Okhttp配合
 参考文档：[快速Android开发系列网络篇之Retrofit](http://www.cnblogs.com/angeldevil/p/3757335.html)
 GITHUB：[Square/retrofit](https://github.com/square/retrofit)
 
-
-
-
- - RETROFIT
-* 代码规范
-    * private修饰变量前缀加m，例如：private int mCount;
-    * static修饰变量前缀加s，例如：static String sName;
-    * const常量为大写，例如：private final static int DEFAULT_TIME;
-    * xml布局文件命名为：activity_topic, fragment_feed, layout_loading, dialog_selector等
-    * 控件id一般为操作大领域_小领域_控件类型，例如：car_wheel_btn;
-    * 
