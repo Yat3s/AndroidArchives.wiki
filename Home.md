@@ -20,6 +20,7 @@
  - 未完成的功能/实现方案含有trick的代码需要加上 `TODO` 标签。 
  - Android Studio 自带有word check单词检查功能，对于有波浪线并且错误的单词建议修改。
  - 函数的命名尽量是如果是涵盖所有的实现内容，比如`buyCar()`, 该函数仅包含买车的所有实现，尽量不要出现其他的功能实现，当然可以包含准备买车的一些检查等。
+ - 尽量做到代码即注释，没有必要写过多的多余代码，仅在你的实现逻辑不太容易理解或者方案有所trick时候需要加上注释。
 
 
 
@@ -89,7 +90,32 @@ public void commit() {
 > 参考文档：[Butterknife docs](http://jakewharton.github.io/butterknife/)   
 > GITHUB：[JakeWharton/butterknife](https://github.com/JakeWharton/butterknife)
 
+## Size optimized / 体积优化方案
+- 在多个module中尽量使用同一个`compile sdk version`
+- 可以用使用lint工具查找unused resource删除掉无用资源。
+- 给release包进行混淆处理，在Gradle里面配置`minifyEnable = true` 即可。
+- 在含有多套的图片/icon的时候尽量只使用1-2套，保证在市面上流行的机器正常运行即可，所有png都需要经过压缩。
+- 移除无用的代码和module。
+
+## Performance optimized / 性能优化方案
+- 可以用自带的memory heap工具查看当前页面所在的泄露问题。
+- 在使用glide的时候，我们的placeholder应该是一个单例，这里glide存在一个bug每次创建placeholder都会占用内存。
+- 在加载图片的时候，服务器尽量返回大小合适的图片。
+- 在写xml布局的时候，尽量少嵌套多层布局，尽量少用RelativeLayout布局，能用LinearLayout尽量使用。
+- **在写任何异步请求的时候都需要在脑海中注意当前异步任务未完成但是页面已经关闭的情况**。
+- 在写列表页的时候尽量考虑每个bindItem的时候时间复杂度，每次bindItem时候的时间复杂度尽量保持在<=O(n)。
+
+
+
+
+
 ## Others tip / 其他提示
 - 在开发中尽量用Gradle/Jar导入项目，可以省去Java类的编译时间。
 - 一些通用性的View尽量去封装处理，比如咱们的`我的`个人信息里面有多个item是可以复用在多个个人信息页中。
+- 尽量不要手动解析JSON, 可以参考使用GSON或者fastJSON, 因为如果一个参数名修改，你需要修改实体类同时需要修改解析的方法。
+- 在多个Activity需要使用的方法建议写到`BaseActivity`中，同时需要注意是否申请多余的内存空间（若是可以考虑懒加载）。
+- 大部分复杂的异步逻辑都可以通过RxJava进行实现简化。
+- 我们的api不要放在res中，可以写在单一的java文件或者properties文件里面。
+- 在写一些可抽离的通用的View/Utils时候可以在文件名加上公司或者团队前缀，方便以后的抽离也方便后来人使用。
+- 尽量写带
 
