@@ -90,13 +90,6 @@ public void commit() {
 > 参考文档：[Butterknife docs](http://jakewharton.github.io/butterknife/)   
 > GITHUB：[JakeWharton/butterknife](https://github.com/JakeWharton/butterknife)
 
-## Size optimized / 体积优化方案
-- 在多个module中尽量使用同一个`compile sdk version`
-- 可以用使用lint工具查找unused resource删除掉无用资源。
-- 给release包进行混淆处理，在Gradle里面配置`minifyEnable = true` 即可。
-- 在含有多套的图片/icon的时候尽量只使用1-2套，保证在市面上流行的机器正常运行即可，所有png都需要经过压缩。
-- 移除无用的代码和module。
-
 ## Performance optimized / 性能优化方案
 - 可以用自带的memory heap工具查看当前页面所在的泄露问题。
 - 在使用glide的时候，我们的placeholder应该是一个单例，这里glide存在一个bug每次创建placeholder都会占用内存。
@@ -105,9 +98,12 @@ public void commit() {
 - **在写任何异步请求的时候都需要在脑海中注意当前异步任务未完成但是页面已经关闭的情况**。
 - 在写列表页的时候尽量考虑每个bindItem的时候时间复杂度，每次bindItem时候的时间复杂度尽量保持在<=O(n)。
 
-
-
-
+## Size optimized / 体积优化方案
+- 在多个module中尽量使用同一个`compile sdk version`
+- 可以用使用lint工具查找unused resource删除掉无用资源。
+- 给release包进行混淆处理，在Gradle里面配置`minifyEnable = true` 即可。
+- 在含有多套的图片/icon的时候尽量只使用1-2套，保证在市面上流行的机器正常运行即可，所有png都需要经过压缩。
+- 移除无用的代码和module。
 
 ## Others tip / 其他提示
 - 在开发中尽量用Gradle/Jar导入项目，可以省去Java类的编译时间。
