@@ -105,7 +105,11 @@ public void commit() {
 > GITHUB：[JakeWharton/butterknife](https://github.com/JakeWharton/butterknife
 
 ### RecyclerView
-RecyclerView是Google在5.0的时候取代ListView的一个新的控件，我们项目中大量使用了ListView，现在Google对ListView已经不在有更多的支持，并且我们对ListView并没有任何封装的情况建议更换为RecyclerView，具体使用和ListView大体相同，但是Adapter会有不一样，我封装了一套比较完整的Adapter，具体使用参考如下：
+RecyclerView是Google在5.0的时候取代ListView的一个新的控件，我们项目中大量使用了ListView，现在Google对ListView已经不在有更多的支持，并且我们对ListView并没有任何封装的情况建议更换为RecyclerView，RecyclerView具有如下几个特性：
+- 支持横向纵向的Linear/Grid布局，同时还支持瀑布流。
+- Adapter已经封装好ViewHolder，不需要我们再对ViewHolder进行复用处理。
+- 支持多项item动画，同时可以配合CoordinateLayout使用能很好的实现Material Design的风格。
+具体使用和ListView大体相同，但是Adapter会有不一样，我封装了一套比较完整的Adapter，具体使用参考如下：
 ```
 public class MusicAdapter extends BaseAdapter<MusicModel> {
     public MusicAdapter(Context context) {
