@@ -87,6 +87,7 @@ Retrofit 是`Square`公司开发的一个网络库，能完美的和Okhttp配合
 > 参考文档：[快速Android开发系列网络篇之Retrofit](http://www.cnblogs.com/angeldevil/p/3757335.html)   
 > GITHUB：[Square/retrofit](https://github.com/square/retrofit)
 
+## View & Layout  / 视图布局层的处理
 ### ButterKnife
 ButterKnife是一个View注入的插件，对比于现在的我们所使用Annotation来说，ButterKnife所使用的apt在编译时候生成view的注释代码大大加快了在运行时候通过注解反射来绑定View的时间，可以通过Android Studio插件进行一键来生成View的绑定。  
 ![d2](https://cloud.githubusercontent.com/assets/14801837/23286494/df856c4c-fa72-11e6-965c-9064ae7adbee.gif) 
@@ -101,7 +102,41 @@ public void commit() {
 }
 ```
 > 参考文档：[Butterknife docs](http://jakewharton.github.io/butterknife/)   
-> GITHUB：[JakeWharton/butterknife](https://github.com/JakeWharton/butterknife)
+> GITHUB：[JakeWharton/butterknife](https://github.com/JakeWharton/butterknife
+
+### RecyclerView
+RecyclerView是Google在5.0的时候取代ListView的一个新的控件，我们项目中大量使用了ListView，现在Google对ListView已经不在有更多的支持，并且我们对ListView并没有任何封装的情况建议更换为RecyclerView，具体使用和ListView大体相同，但是Adapter会有不一样，我封装了一套比较完整的Adapter，具体使用参考如下：
+```
+public class MusicAdapter extends BaseAdapter<MusicModel> {
+    public MusicAdapter(Context context) {
+        super(context);
+    }
+
+    @Override
+    protected void bindDataToItemView(BaseViewHolder holder, MusicModel item, int position) {
+        holder.setText(R.id.name_tv, item.name)
+                .setText(R.id.price_tv, "$ " + item.price)
+                .setTextColorRes(R.id.price_tv, R.color.white);
+        holder.getView(R.id.custom_view).setXXXX();
+
+        if(isLargeMusicItem(position, item)) {
+            // Do something
+        }
+    }
+
+    @Override
+    protected int getItemViewLayoutId(int position, MusicModel musicModel) {
+        if (isLargeMusicItem(position, musicModel)) {
+            return R.layout.item_music_large;
+        }
+        return R.layout.item_music_small;
+    }
+
+    private boolean isLargeMusicItem(int position, MusicModel musicModel) {
+        return 0 == position % 3 && musicModel.price < 80;
+    }
+}
+```
 
 ## Performance optimized / 性能优化方案
 - 可以用自带的memory heap工具查看当前页面所在的泄露问题。
