@@ -1,6 +1,6 @@
 该文档主要用户对**`SJH - Android Client`**的优化方案和策略。
 
-## Code Style / 代码规范
+## Code Style / 代码规范&习惯
  - private修饰变量前缀加m，例如：private int mCount;
  - static修饰变量前缀加s，例如：static String sName;
  - const常量为大写，例如：private final static int DEFAULT_TIME;
@@ -16,6 +16,9 @@
     static final int DEFAULT_TEXT_SIZE = 14;
     textview.setTextSize(DEFAULT_TEXT_SIZE);
 ```
+ - 请勿保留无用的注释掉的代码，多余的注释代码会影响阅读代码的效率（颜色和行参吃不齐），如果需要找到以前的代码可以通过`git log [FILENAME]`即可，或者在Android Studio里面右键--GIT--git history即可查看历史。
+ - 未完成的功能/实现方案含有trick的代码需要加上 `TODO` 标签。 
+
 
 
 ## Architecture / 基本结构
