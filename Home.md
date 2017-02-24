@@ -109,7 +109,7 @@ RecyclerView是Google在5.0的时候取代ListView的一个新的控件，我们
 - 支持横向纵向的Linear/Grid布局，同时还支持瀑布流。
 - Adapter已经封装好ViewHolder，不需要我们再对ViewHolder进行复用处理。
 - 支持多项item动画，同时可以配合CoordinateLayout使用能很好的实现Material Design的风格。    
-具体使用和ListView大体相同，但是Adapter会有不一样，我封装了一套比较完整的Adapter，具体使用参考如下：
+具体使用和ListView大体相同，但是Adapter会有不一样，我封装了一套比较完整的Adapter([传送门](https://github.com/Yat3s/BaseRecyclerViewAdapter))，具体使用参考如下：
 ```
 public class MusicAdapter extends BaseAdapter<MusicModel> {
     public MusicAdapter(Context context) {
