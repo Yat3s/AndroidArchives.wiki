@@ -12,7 +12,7 @@
     static final String EXTRA_ERP = "erp;   
     intent.putExtra(EXTRA_ERP, erpValues)"
 ```
-  - `textview.setTextSize(14)`; 建议写成 
+   - `textview.setTextSize(14)`; 建议写成 
 ```
 static final int DEFAULT_TEXT_SIZE = 14;
 textview.setTextSize(DEFAULT_TEXT_SIZE);
