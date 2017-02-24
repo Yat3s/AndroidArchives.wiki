@@ -7,12 +7,12 @@
  - xml布局文件命名为：activity_topic, fragment_feed, layout_loading, dialog_selector等
  - 控件id一般为操作大领域-小领域-控件类型，例如：car_wheel_btn;
  - 注意**尽量不要出现Magic number/Hard code**，例如:
-  - `intent.putExtra("erp", erpValues)`建议写成
+  1. `intent.putExtra("erp", erpValues)`建议写成
 ```   
     static final String EXTRA_ERP = "erp;   
     intent.putExtra(EXTRA_ERP, erpValues)"
 ```
-   - `textview.setTextSize(14)`; 建议写成 
+  2. `textview.setTextSize(14)`; 建议写成 
 ```
 static final int DEFAULT_TEXT_SIZE = 14;
 textview.setTextSize(DEFAULT_TEXT_SIZE);
