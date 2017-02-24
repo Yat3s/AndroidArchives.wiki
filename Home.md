@@ -70,7 +70,8 @@ Retrofit 是`Square`公司开发的一个网络库，能完美的和Okhttp配合
 > GITHUB：[Square/retrofit](https://github.com/square/retrofit)
 
 ### ButterKnife
-ButterKnife是一个View注入的插件，对比于现在的我们所使用Annotation来说，ButterKnife所使用的apt在编译时候生成view的注释代码大大加快了在运行时候通过注解反射来绑定View的时间，可以通过Android Studio插件进行一键来生成View的绑定。   
+ButterKnife是一个View注入的插件，对比于现在的我们所使用Annotation来说，ButterKnife所使用的apt在编译时候生成view的注释代码大大加快了在运行时候通过注解反射来绑定View的时间，可以通过Android Studio插件进行一键来生成View的绑定。  
+![d2](https://cloud.githubusercontent.com/assets/14801837/23286494/df856c4c-fa72-11e6-965c-9064ae7adbee.gif) 
 **使用参考：**
 ```
 @Bind(R.id.toolbar)
