@@ -1,4 +1,15 @@
 该文档主要用户对**`SJH - Android Client`**的优化方案和策略。
+- [Code Style / 代码规范&习惯](https://github.com/Yat3s/AndroidArchives/wiki#code-style--%E4%BB%A3%E7%A0%81%E8%A7%84%E8%8C%83%E4%B9%A0%E6%83%AF)   
+- [Speed up / 敏捷性开发](https://github.com/Yat3s/AndroidArchives/wiki#speed-up--%E6%95%8F%E6%8D%B7%E6%80%A7%E5%BC%80%E5%8F%91)   
+- [Teamwork / 团队协作](https://github.com/Yat3s/AndroidArchives/wiki#teamwork--%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C)
+- [Architecture / 基本结构](https://github.com/Yat3s/AndroidArchives/wiki#architecture--%E5%9F%BA%E6%9C%AC%E7%BB%93%E6%9E%84)
+- [Network & Protocol / 网络协议处理](https://github.com/Yat3s/AndroidArchives/wiki#network--protocol---%E7%BD%91%E7%BB%9C%E5%8D%8F%E8%AE%AE%E5%A4%84%E7%90%86)
+- [View & Layout / 视图布局层的处理](https://github.com/Yat3s/AndroidArchives/wiki#view--layout---%E8%A7%86%E5%9B%BE%E5%B8%83%E5%B1%80%E5%B1%82%E7%9A%84%E5%A4%84%E7%90%86)
+- [Performance optimized / 性能优化方案](https://github.com/Yat3s/AndroidArchives/wiki#performance-optimized--%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E6%96%B9%E6%A1%88)
+- [Size optimized / 体积优化方案](https://github.com/Yat3s/AndroidArchives/wiki#size-optimized--%E4%BD%93%E7%A7%AF%E4%BC%98%E5%8C%96%E6%96%B9%E6%A1%88)
+- [Others tip / 其他提示](https://github.com/Yat3s/AndroidArchives/wiki#others-tip--%E5%85%B6%E4%BB%96%E6%8F%90%E7%A4%BA)
+
+
 
 ## Code Style / 代码规范&习惯
  - private修饰变量前缀加m，例如：private int mCount;
