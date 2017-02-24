@@ -6,6 +6,18 @@
  - const常量为大写，例如：private final static int DEFAULT_TIME;
  - xml布局文件命名为：activity_topic, fragment_feed, layout_loading, dialog_selector等
  - 控件id一般为操作大领域-小领域-控件类型，例如：car_wheel_btn;
+ - 注意**尽量不要出现Magic number/Hard code**，例如:
+  - `intent.putExtra("erp", erpValues)`建议写成
+```   
+    static final String EXTRA_ERP = "erp;   
+    intent.putExtra(EXTRA_ERP, erpValues)"
+```
+  - `textview.setTextSize(14)`; 建议写成 
+```
+static final int DEFAULT_TEXT_SIZE = 14;
+textview.setTextSize(DEFAULT_TEXT_SIZE);
+```
+
 
 ## Architecture / 基本结构
 ![image](https://cloud.githubusercontent.com/assets/14801837/23258443/41c05e0a-fa03-11e6-8797-c58f1ccd5253.png)
